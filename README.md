@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <a href="[https://s0vie.online]">s0vie.online</a> &nbsp;&nbsp;
+  <a href="https://s0vie.online">s0vie.online</a> &nbsp;&nbsp;
 </p>
